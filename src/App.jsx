@@ -73,7 +73,7 @@ export default function App() {
     setStatus("loading");
     Promise.resolve(items).then((data) => { setMenuItems(data); setStatus(data.length ? "ready" : "empty"); }).catch(() => setStatus("error"));
   }
-  function closeNav() { setMenuOpen(false); }
+  useEffect(() => {\n    if (!menuOpen) return;\n    const onKeyDown = (event) => { if (event.key === "Escape") setMenuOpen(false); };\n    window.addEventListener("keydown", onKeyDown);\n    return () => window.removeEventListener("keydown", onKeyDown);\n  }, [menuOpen]);\n\n  function closeNav() { setMenuOpen(false); }
 
   return <div ref={root}>
     <div className="topbar"><div className="container topbar-inner"><span>كوخ الدجاج — الجميلية، حلب · منذ 2011</span><a href={"tel:" + phone} dir="ltr">للطلب: +963 993 354 919</a></div></div>
