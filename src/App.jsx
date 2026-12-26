@@ -85,7 +85,7 @@ export default function App() {
   return <div ref={root}>
     <div className="topbar"><div className="container topbar-inner"><span>كوخ الدجاج — الجميلية، حلب · منذ 2011</span><a href={"tel:" + phone} dir="ltr">للطلب: +963 993 354 919</a></div></div>
     <header className="header"><div className="container nav">
-      <a className="brand" href="#home" aria-label="كوخ الدجاج"><span className="brand-mark">CH</span><span><strong>كوخ الدجاج</strong><small>CHICKEN HUT · ALEPPO</small></span></a>
+      <a className="brand" href="#home" aria-label="كوخ الدجاج"><span><strong>كوخ الدجاج</strong><small>CHICKEN HUT · ALEPPO</small></span></a>
       <button className="menu-toggle" type="button" aria-label={menuOpen ? "إغلاق القائمة" : "فتح القائمة"} aria-expanded={menuOpen} aria-controls="main-nav" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
       <nav id="main-nav" className={menuOpen ? "nav-links open" : "nav-links"}>
         <a href="#home" onClick={closeNav}>الرئيسية</a><a href="#menu" onClick={closeNav}>قائمة الطعام</a><a href="#about" onClick={closeNav}>عن المطعم</a><a href="#location" onClick={closeNav}>الموقع</a><a href="#contact" onClick={closeNav}>التواصل</a>
