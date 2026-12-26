@@ -132,6 +132,13 @@ export default function App() {
             <div className="hours-row"><span>السبت والاثنين – الخميس</span><strong>10:00 ص – 11:00 م</strong></div><div className="hours-row"><span>الجمعة والأحد</span><strong>10:30 ص – 11:00 م</strong></div>
           </aside>
         </div>
+        <div className="details-strip">
+          <div><span>تقييم Google المذكور</span><strong>4.2 / 5</strong><small>أكثر من 169 مراجعة</small></div>
+          <div><span>توصيات Facebook</span><strong>92%</strong><small>بحسب البيانات المقدمة</small></div>
+          <div><span>متوسط سعر الوجبة</span><strong>24,000 – 60,000 ل.س</strong><small>سعر تقريبي قابل للتغيير</small></div>
+          <div><span>الدفع والطعام</span><strong>طعام حلال · نقداً</strong><small>يرجى التأكد من المطعم</small></div>
+        </div>
+        <div className="service-notes"><p><strong>الخدمات:</strong> جلسات عائلية داخلية مكيّفة، جلسات خارجية، خدمة طاولات، سفري، توصيل، وتجهيز طلبات المجموعات والمناسبات.</p><p><strong>مواقف السيارات:</strong> تتوفر مواقف شارع مجانية بالقرب من المطعم، وقد تكون مزدحمة في المساء. يُنصح بالاتصال مسبقاً في أوقات الذروة.</p></div>
       </div></section>
       <section className="contact-section section-space" id="contact"><div className="container contact-grid">
         <div className="contact-copy reveal"><span className="eyebrow">للطلب والاستفسار</span><h2>وجبتكم على بُعد اتصال.</h2><p>اتصلوا بالمطعم للاستفسار عن الأسعار والتوفر والطلبات الكبيرة. يتوفر التوصيل عبر الهاتف ومنصتي طلباتك بلس وBeeOrder.</p>
