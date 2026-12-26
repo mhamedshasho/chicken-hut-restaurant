@@ -162,3 +162,13 @@ blockquote { hanging-punctuation: first last; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+
+/* Header wordmark: text-only, larger brand name. */
+.brand { gap: 0; }
+.brand strong { font-size: clamp(25px, 2.3vw, 31px); line-height: 1.18; }
+.brand small { margin-top: 3px; font-size: 11px; letter-spacing: 1.5px; }
+@media (max-width: 720px) {
+  .brand strong { font-size: 25px; }
+  .brand small { font-size: 10px; }
+}
