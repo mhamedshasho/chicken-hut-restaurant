@@ -57,3 +57,108 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .service-notes p, .menu-note { font-size: 15px; }
   .dish-title span, .details-strip small, .footer-inner > span { font-size: 13px; }
 }
+
+
+/* Chicken Hut design system refinement */
+:root {
+  --paper: #fffdf7;
+  --ink: #8b1a1a;
+  --accent: #f6c324;
+  --paper-soft: #fffdf7;
+  --ink-muted: #8b1a1a;
+  --accent-soft: #f6c324;
+  --brand-red: #b72222;
+  --brand-red-dark: #8b1a1a;
+  --brand-gold: #f6c324;
+  --brand-gold-light: #f6c324;
+  --brand-blue: #8b1a1a;
+  --brand-white: #fffdf7;
+  --font-body: "IBM Plex Sans Arabic", sans-serif;
+  --font-display: "Cairo", "IBM Plex Sans Arabic", sans-serif;
+  --radius: 12px;
+  --shadow: 0 18px 42px rgb(183 34 34 / 16%);
+  --ease: cubic-bezier(.2,.75,.25,1);
+  direction: ltr;
+}
+html, body { direction: ltr; }
+body { font-size: 16px; }
+.hero-copy, .section-heading, .about-copy, .contact-copy,
+.branch-card, .hours-card, .social-card, .feature-card,
+.dish-copy, .state-panel, .service-notes, .menu-note {
+  direction: rtl;
+}
+.section-heading, .feature-card, .dish-copy, .branch-card,
+.hours-card, .social-card, .state-panel, .service-notes {
+  text-align: right;
+}
+.section-heading { text-align: center; }
+h1, h2, h3, .brand strong, .feature-card h3, .dish-copy h3 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -.025em;
+}
+p, .nav-links, .button, .filter, .topbar, .footer {
+  font-family: var(--font-body);
+}
+.header, .feature-card, .dish-card, .branch-card, .hours-card,
+.social-card, .state-panel, .details-strip > div, .about-points span,
+.filter, .button, .menu-toggle, .location-note, .brand-mark,
+.social-card > a > span, .delivery-partners b {
+  border-radius: var(--radius);
+}
+.hero, .footer { min-height: 0; }
+.hero { min-height: min(850px, 92svh); }
+:where(.hero-copy > *, .hero-visual, .feature-card, .dish-card,
+.about-copy, .contact-copy, .social-card) {
+  will-change: opacity, transform;
+}
+:where(.hero-copy > *, .hero-visual) {
+  animation-timing-function: var(--ease);
+}
+.hero-facts { border-top-color: rgb(255 253 247 / 22%); }
+.feature-card, .details-strip > div { border-color: rgb(139 26 26 / 10%); }
+.feature-card b, .eyebrow, .hours-title svg, .location-note svg {
+  color: var(--accent);
+}
+.dish-title span, .social-card > a > span {
+  color: var(--ink);
+  background: rgb(246 195 36 / 22%);
+}
+.photo-state {
+  color: var(--ink);
+  background: var(--paper);
+}
+.skeleton {
+  background: rgb(139 26 26 / 9%);
+  animation: pulse 1.2s ease-in-out infinite alternate;
+}
+.button, .filter, .menu-toggle { white-space: nowrap; }
+.button { min-width: 0; }
+.button-primary { box-shadow: 0 8px 22px rgb(183 34 34 / 18%); }
+.button-primary:hover { box-shadow: 0 12px 28px rgb(183 34 34 / 24%); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+img { background: rgb(139 26 26 / 7%); }
+blockquote { hanging-punctuation: first last; }
+@media (max-width: 720px) {
+  .hero { min-height: auto; }
+  .hero-grid, .about-grid, .location-grid, .contact-grid { gap: 34px; }
+  .hero-actions, .contact-actions, .branch-actions { gap: 8px; }
+  .hero-actions .button, .contact-actions .button, .branch-actions .button {
+    min-width: 0;
+    white-space: nowrap;
+    font-size: clamp(11px, 3.1vw, 14px);
+  }
+  .hero-copy h1 { line-height: 1.2; }
+  .section-space { padding-block: clamp(58px, 12vw, 76px); }
+  .feature-grid, .dish-grid { gap: 14px; }
+}
+@media (max-width: 360px) {
+  .container { width: calc(100% - 24px); }
+  .hero-actions .button, .contact-actions .button, .branch-actions .button {
+    padding-inline: 6px;
+    font-size: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
